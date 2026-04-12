@@ -1,6 +1,4 @@
 """
-facebook_scraper.py
-====================
 Tự động đọc News Feed và bài viết Group Facebook
 sử dụng Chrome profile đã đăng nhập sẵn — KHÔNG yêu cầu nhập lại mật khẩu.
 Có tính năng chụp ảnh từng bài viết và lưu vào folder images.
@@ -50,13 +48,13 @@ CONFIG = {
     "max_groups": 10,
 
     # --- Thư mục gốc lưu kết quả ---
-    "output_dir": r"C:\facebook_data",
+    "output_dir": r"LOG",
 
     # --- Thư mục lưu ảnh screenshot ---
     # Cấu trúc bên trong:
     #   images/newsfeed/newsfeed_001_143022.png
     #   images/groups/Ten_Nhom/Ten_Nhom_001_143055.png
-    "images_dir": r"C:\facebook_data\images",
+    "images_dir": r"LOG/images",
 
     # --- Bật/tắt tính năng chụp ảnh ---
     "enable_screenshots": True,
